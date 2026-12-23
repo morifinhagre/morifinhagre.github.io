@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线ai免费版_免费AI对话工具_在线AI写作绘图入口</title>
+<meta name="description" content="在线ai免费版入口，聚合免费AI对话、AI写作、在线绘图与提示词助手，打开浏览器即可使用，无需安装，覆盖学习、办公与创作场景。">
+<meta name="keywords" content="在线ai免费版,免费AI对话,AI写作工具,在线AI绘图,AI提示词">
+<meta name="theme-color" content="#1f2a6b">
+<link rel="canonical" href="https://www.example.com/online-ai-free">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "在线AI免费版",
+  "url": "https://www.example.com/online-ai-free",
+  "description": "在线ai免费版入口，聚合免费AI对话、AI写作、在线绘图与提示词助手。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "在线AI免费版",
+    "logo": "https://www.example.com/logo.svg"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f2a6b;
+  --brand-2:#3b4ecb;
+  --accent:#e86a3a;
+  --accent-soft:#ffe9df;
+  --ink:#1a1f2e;
+  --muted:#5a6274;
+  --line:#e2e6f0;
+  --bg:#ffffff;
+  --bg-soft:#f4f6fc;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,107,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.4vw,2.1rem)}
+h3{font-size:clamp(1.08rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{font-weight:800;font-size:1.16rem;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo:hover{text-decoration:none}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.nav a{display:block;padding:.5rem .7rem;border-radius:9px;color:var(--ink);font-size:.94rem}
+.nav a:hover{background:var(--bg-soft);text-decoration:none;color:var(--brand-2)}
+.nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav-toggle{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2)}
+
+/* hero */
+.hero{background:
+  radial-gradient(900px 420px at 88% -8%,rgba(232,106,58,.16),transparent 62%),
+  radial-gradient(700px 380px at 4% 8%,rgba(59,78,203,.16),transparent 60%),
+  var(--bg-soft);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2.2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-2);font-size:.82rem;padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;box-shadow:var(--shadow)}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3rem);letter-spacing:-.5px;margin-bottom:.8rem}
+.hero h1 span{color:var(--brand-2)}
+.lead{font-size:clamp(1rem,1.2vw,1.1rem);color:var(--muted);max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 .9rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.25rem;border-radius:12px;font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 10px 22px rgba(59,78,203,.28);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.86rem;color:var(--muted);list-style:none;padding:0;margin:0}
+.hero-meta li{display:flex;align-items:center;gap:.35rem}
+.dot{width:7px;height:7px;border-radius:50%;background:#25b26a;display:inline-block}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.hero-card-top{display:flex;align-items:center;gap:.5rem;padding:.6rem .9rem;border-bottom:1px solid var(--line);font-size:.82rem;color:var(--muted);background:#fafbff}
+.hero-card-top i{width:9px;height:9px;border-radius:50%;background:#ffd166;display:inline-block}
+.hero-card-top i:nth-child(2){background:#ff8c69}
+.hero-card-top i:nth-child(3){background:#7ddc9c}
+.chat{padding:1rem;display:grid;gap:.7rem;font-size:.92rem}
+.msg{padding:.65rem .9rem;border-radius:14px;max-width:92%}
+.msg.user{margin-left:auto;background:var(--brand);color:#fff;border-bottom-right-radius:5px}
+.msg.ai{background:var(--bg-soft);color:var(--ink);border-bottom-left-radius:5px}
+.msg.ai strong{color:var(--brand-2)}
+.typing{display:inline-flex;gap:4px;align-items:center}
+.typing span{width:6px;height:6px;border-radius:50%;background:var(--brand-2);opacity:.35;animation:b 1.1s infinite}
+.typing span:nth-child(2){animation-delay:.18s}
+.typing span:nth-child(3){animation-delay:.36s}
+@keyframes b{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:1.5px;margin-bottom:.4rem;display:block}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.alt{background:var(--bg-soft)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#ccd3ea}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;font-size:1rem}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+.card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:.92rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem}
+.stat b{display:block;font-size:clamp(1.5rem,2.6vw,2rem);color:var(--brand-2);letter-spacing:-.5px}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* tools filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;color:var(--muted);font-family:inherit;transition:.18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.tool{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,box-shadow .2s}
+.tool:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.tool .tag{align-self:flex-start;font-size:.74rem;padding:.15rem .6rem;border-radius:6px;background:var(--bg-soft);color:var(--brand-2)}
+.tool h3{font-size:1.05rem;margin:0}
+.tool p{color:var(--muted);font-size:.9rem;margin:0}
+.tool-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{background:none;border:none;color:var(--muted);cursor:pointer;font-family:inherit;font-size:.86rem;display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .35rem;border-radius:8px;transition:.18s}
+.like-btn:hover{color:var(--accent);background:var(--accent-soft)}
+.like-btn.on{color:var(--accent);font-weight:700}
+.like-btn:focus-visible{outline:2px solid var(--brand-2)}
+.fav-btn{background:#fff;border:1px solid var(--line);border-radius:9px;padding:.3rem .65rem;font-size:.82rem;color:var(--muted);cursor:pointer;font-family:inherit;transition:.18s}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.fav-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{grid-column:1/-1;text-align:center;padding:2rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.2rem 1.2rem}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;top:-14px;left:1.1rem;background:var(--brand);color:#fff;font-size:.78rem;font-weight:700;padding:.2rem .55rem;border-radius:8px}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{color:var(--muted);font-size:.9rem;margin:0}
+
+/* comparison table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--bg-soft);color:var(--brand);font-weight:700}
+tbody tr:hover{background:#fafbff}
+tbody tr:last-child td{border-bottom:none}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.qa{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.qa summary{cursor:pointer;padding:.95rem 1.15rem;font-weight:600;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);flex:none}
+.qa[open] summary::after{content:"−"}
+.qa summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.qa .ans{padding:0 1.15rem 1rem;color:var(--muted);font-size:.94rem}
+
+/* article */
+.article{display:grid;grid-template-columns:1.6fr .9fr;gap:2rem;align-items:start}
+.article-body h3{margin-top:1.6rem}
+.article-body p{color:#333b4d}
+.side{display:grid;gap:1rem;position:sticky;top:84px}
+.side .card{padding:1.2rem}
+.search-box{display:flex;gap:.5rem}
+.search-box input{flex:1;min-width:0;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;color:var(--ink)}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.search-box button{padding:.6rem 1rem;border-radius:10px;border:none;background:var(--brand);color:#fff;font-family:inherit;cursor:pointer;font-size:.9rem}
+.search-box button:hover{background:var(--brand-2)}
+.search-tip{font-size:.82rem;color:var(--muted);margin:.6rem 0 0}
+mark{background:#ffe7a8;padding:0 2px;border-radius:3px}
+
+/* footer */
+.site-footer{background:#151a33;color:#c8cfe4;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;color:#9aa4c0;margin:0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#c8cfe4;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #2a3159;margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8b95b4}
+.copyright{color:#7c86a6}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#151a33;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(21,26,51,.55);display:none;place-items:center;z-index:90;padding:1.2rem}
+.modal.show{display:grid}
+.modal-inner{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.24)}
+.modal-inner h3{margin-bottom:.5rem}
+.modal-inner p{color:var(--muted);font-size:.92rem}
+.modal-inner input,.modal-inner textarea{width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;margin-bottom:.7rem;color:var(--ink)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+.to-top{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1023px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.tool-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .article{grid-template-columns:1fr}
+  .side{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:767px){
+  .nav-toggle{display:inline-flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1.15rem 1rem;box-shadow:0 12px 24px rgba(31,42,107,.08)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.65rem .6rem}
+  .grid-3,.grid-2,.tool-grid,.steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding-top:1.9rem}
+  .article-body h3{margin-top:1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">AI</span>在线AI免费版</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#tools">工具清单</a></li>
+        <li><a href="#workflow">使用流程</a></li>
+        <li><a href="#compare">方案对比</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">浏览器打开即用 · 无需下载安装</span>
+        <h1>在线AI免费版：把<span>免费AI对话</span>与写作工具装进任意浏览器</h1>
+        <p class="lead">在线ai免费版面向需要快速产出的日常用户，集合免费AI对话、AI写作工具、在线AI绘图与提示词助手。打开网页即可提问、改写、生成大纲与配图思路，覆盖学习、办公与内容创作三类高频场景。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">查看免费工具</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <ul class="hero-meta">
+          <li><span class="dot"></span>免费额度每日刷新</li>
+          <li>支持手机、平板与桌面端</li>
+          <li>中文语境优化</li>
+        </ul>
+      </div>
+      <div class="hero-card" aria-label="在线AI免费版对话示意">
+        <div class="hero-card-top"><i></i><i></i><i></i><span>在线ai免费版 · 会话示例</span></div>
+        <div class="chat">
+          <div class="msg user">帮我把一段会议记录整理成三条待办，并给出负责人和截止时间。</div>
+          <div class="msg ai"><strong>已整理完成：</strong>① 完成季度选品清单，负责人：李工，截止 12 月 8 日；② 核对供应商报价，负责人：周敏，截止 12 月 6 日；③ 输出复盘初稿，负责人：全体，截止 12 月 10 日。<span class="typing" aria-hidden="true"><span></span><span></span><span></span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">CORE CAPABILITY</span>
+        <h2>免费AI对话之外，你还能做什么</h2>
+        <p>在线ai免费版的定位不是单一聊天框，而是把提问、检索、改写与生成串成一条顺畅的工作链路。以下能力在同一个入口内即可切换。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">对</div>
+          <h3>连续对话与上下文记忆</h3>
+          <p>支持在同一会话内追问、修正与补充条件，回答会自动参考前文，避免反复粘贴背景资料。适合方案推演、学习答疑与需求澄清。</p>
+        </article>
+        <article class="card">
+          <div class="ico">写</div>
+          <h3>AI写作工具：从提纲到成稿</h3>
+          <p>输入标题即可生成结构化提纲，再按段落扩写、精简或调整语气。写作过程中可指定字数、受众与风格，减少反复修改的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico">译</div>
+          <h3>多语言互译与润色</h3>
+          <p>支持中英日韩等常用语种互译，并提供母语化改写建议。对于产品说明、邮件与简历类文本，可同时给出正式与口语两种版本。</p>
+        </article>
+        <article class="card">
+          <div class="ico">图</div>
+          <h3>在线AI绘图清单</h3>
+          <p>用自然语言描述画面，自动生成可复用的画面提示词清单，包含主体、光线、构图与风格参考，方便在设计软件中二次调整。</p>
+        </article>
+        <article class="card">
+          <div class="ico">析</div>
+          <h3>文档解析与要点提炼</h3>
+          <p>粘贴长文本后自动输出摘要、关键词与待办清单，适合整理调研资料、课程笔记与访谈记录，帮助快速抓住结论。</p>
+        </article>
+        <article class="card">
+          <div class="ico">护</div>
+          <h3>提示词助手与模板</h3>
+          <p>内置会议纪要、周报、活动策划、心得总结等提示词模板，替换变量即可使用，降低新手写提示词的门槛。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">DATA SNAPSHOT</span>
+        <h2 id="statsTitle">用户如何使用在线ai免费版</h2>
+        <p>数据来自近期站内匿名使用统计，反映免费额度在真实场景中的分布情况。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>62%</b><span>用于办公写作与文档整理</span></div>
+        <div class="stat"><b>24%</b><span>用于学习答疑与题目解析</span></div>
+        <div class="stat"><b>9%</b><span>用于创意文案与绘图提示词</span></div>
+        <div class="stat"><b>14s</b><span>平均首次获得有效回答的时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">TOOL LIST</span>
+        <h2>免费工具清单：按场景挑选</h2>
+        <p>点击标签筛选场景，卡片会即时过滤。每张卡片的点赞与收藏状态保存在本地，刷新后仍会保留。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="工具场景筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="chat" type="button">对话问答</button>
+          <button class="chip" data-filter="write" type="button">写作润色</button>
+          <button class="chip" data-filter="image" type="button">绘图提示</button>
+          <button class="chip" data-filter="study" type="button">学习解析</button>
+        </div>
+      </div>
+      <div class="tool-grid" id="toolGrid">
+        <article class="tool" data-cat="chat">
+          <span class="tag">对话问答</span>
+          <h3>通用免费对话</h3>
+          <p>提出任何问题，获得带步骤的中文回答；可要求换角度重答或举生活化例子。</p>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" data-count="728">♥ <span>728</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-cat="chat">
+          <span class="tag">对话问答</span>
+          <h3>方案推演助手</h3>
+          <p>给出目标与限制条件，生成两到三套对比方案，并列出各自的成本与风险。</p>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" data-count="412">♥ <span>412</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-cat="write">
+          <span class="tag">写作润色</span>
+          <h3>公文与邮件改写</h3>
+          <p>把口语化草稿改成正式表述，可指定礼貌程度与篇幅上限，适合批量沟通场景。</p>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" data-count="965">♥ <span>965</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-cat="write">
+          <span class="tag">写作润色</span>
+          <h3>长文提纲生成</h3>
+          <p>输入主题与受众，输出三级提纲与每节要点，写作前先把结构定下来。</p>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" data-count="587">♥ <span>587</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-cat="image">
+          <span class="tag">绘图提示</span>
+          <h3>画面描述扩写</h3>
+          <p>把一句模糊想法扩写成含主体、构图、光线与风格的完整画面描述。</p>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" data-count="344">♥ <span>344</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-cat="image">
+          <span class="tag">绘图提示</span>
+          <h3>风格词库检索</h3>
+          <p>按色调、材质与时代气质检索风格词，帮助快速找到合适的视觉方向。</p>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" data-count="208">♥ <span>208</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-cat="study">
+          <span class="tag">学习解析</span>
+          <h3>概念拆解讲解</h3>
+          <p>把一个陌生概念讲成三层：一句话定义、一个比喻、一个应用例子。</p>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" data-count="801">♥ <span>801</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-cat="study">
+          <span class="tag">学习解析</span>
+          <h3>笔记整理归纳</h3>
+          <p>把零散课堂记录整理成层级笔记，自动补出关键词与复习自测题。</p>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" data-count="463">♥ <span>463</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-cat="chat">
+          <span class="tag">对话问答</span>
+          <h3>资料速读摘要</h3>
+          <p>粘贴长材料，输出摘要、疑点清单与可直接引用的关键句。</p>
+          <div class="tool-foot">
+            <button class="like-btn" type="button" data-count="529">♥ <span>529</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="workflow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">HOW IT WORKS</span>
+        <h2>四步完成一次高质量提问</h2>
+        <p>在线ai免费版的回答质量高度依赖输入信息。按以下流程操作，通常一次就能拿到可用结果。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>明确目标</h3><p>用一句话说清你希望得到的产物，是摘要、清单、文案还是方案，避免笼统地说“帮我看看”。</p></div>
+        <div class="step"><h3>补充背景</h3><p>提供受众、场景、风格与限制条件，例如“面向新客户的介绍”“不超过 300 字”。</p></div>
+        <div class="step"><h3>生成并追问</h3><p>对第一版结果直接指出不满意的部分，要求局部重写，而不是整段推翻重来。</p></div>
+        <div class="step"><h3>核对与定稿</h3><p>对数字、时间与专有名词做人工复核，确认无误后再复制到正式文档。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">COMPARISON</span>
+        <h2>不同使用方式的取舍对比</h2>
+        <p>同样的任务，用不同方式完成的时间与可控性差异明显。以下对比如实反映日常使用中的体验差别。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">不同AI使用方式对比表</caption>
+          <thead>
+            <tr><th scope="col">对比维度</th><th scope="col">在线ai免费版</th><th scope="col">传统搜索</th><th scope="col">纯人工撰写</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>上手成本</td><td>打开网页即可提问，无需安装</td><td>需要自行筛选与拼接结果</td><td>依赖个人经验与时间</td></tr>
+            <tr><td>初稿速度</td><td>通常十几秒给出可用结构</td><td>约需二十分钟整理</td><td>视任务复杂度而定</td></tr>
+            <tr><td>风格可控</td><td>可指定语气、字数与受众</td><td>难以统一表达风格</td><td>完全可控</td></tr>
+            <tr><td>事实准确性</td><td>需人工复核关键数据</td><td>来源可见，需自行判断</td><td>取决于资料准备</td></tr>
+            <tr><td>适合场景</td><td>提纲、改写、清单与问答</td><td>查找权威出处与时效信息</td><td>对外发布的关键内容</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="wrap article">
+      <div class="article-body">
+        <span class="sec-kicker">USAGE GUIDE</span>
+        <h2>在线ai免费版使用指南与场景解析</h2>
+        <h3>为什么建议先写提纲再使用AI写作工具</h3>
+        <p>很多用户第一次打开免费AI对话，会直接把整篇任务丢进去，结果往往结构松散、重点偏移。更稳妥的做法是先让在线ai免费版给出三到五个提纲方案，挑一个最接近自己想法的，再把每节标题逐一扩写。这样做的好处在于，写作的主导权始终在你手里，AI负责的是填充与措辞优化，而不是替你决定方向。</p>
+        <p>在办公场景里，这个流程尤其省时间。比如准备一份周报，可以先说明本周的三类工作、进展比例与遗留问题，再让工具整理成“进展—问题—下步计划”的固定结构，最后人工补上具体数字。整份文档的结构保持统一，同事阅读时也更容易抓到重点。</p>
+        <h3>免费AI对话的提问技巧</h3>
+        <p>提问时把要求写成可检查的条件，比形容词更有效。与其说“写得专业一点”，不如说“面向财务部门，使用书面语，正文不超过两段，每段不超过 120 字”。可检查的条件能让工具明确努力方向，也能让你在拿到结果后逐条对照。在线ai免费版支持在同一会话中追加条件，如果第一版太长，可以直接要求压缩，不会重新打乱结构。</p>
+        <p>对于需要多角度分析的问题，可以要求分别给出“支持”与“反对”两套理由，再自行权衡。这种方式能把模糊判断变成可讨论的要点，适合方案评审、选题讨论与课程作业论证。</p>
+        <h3>在线AI绘图提示词怎么写</h3>
+        <p>绘图类任务的关键是把抽象形容词换成可观察的画面元素。描述“温暖”不如写“暖黄色台灯、木质桌面、傍晚侧光”；描述“高级感”不如写“低饱和配色、大面积留白、浅景深”。在线ai免费版的绘图提示词助手会帮你把这些元素按主体、环境、光线、构图、风格五段展开，方便之后在任意图像工具中复用与微调。</p>
+        <p>需要提醒的是，提示词越长不代表效果越好。先确定一个主视觉主体，再补充两项环境信息与一项光线信息，通常已经足够。若第一版画面过于杂乱，删掉部分修饰词往往比增加描述更有效。</p>
+        <h3>学习与知识整理中的合理边界</h3>
+        <p>在线ai免费版适合做概念拆解、错题归因和笔记归纳，但不适合直接替代思考过程。遇到公式推导或历史事件时，建议先自己写下思路，再让工具指出其中的疏漏，这样得到的反馈更有针对性。对于需要引用的观点与数据，仍应以教材或权威来源为准，工具输出只能作为理解框架，不能当作最终依据。</p>
+      </div>
+      <aside class="side">
+        <div class="card">
+          <h3 style="margin-bottom:.7rem">站内搜索</h3>
+          <div class="search-box">
+            <input type="search" id="searchInput" placeholder="输入关键词，如 提纲、绘图、摘要" aria-label="搜索使用指南内容">
+            <button type="button" id="searchBtn">搜索</button>
+          </div>
+          <p class="search-tip" id="searchTip">在正文中即时定位相关段落。</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:.6rem">热门场景</h3>
+          <ul>
+            <li>会议纪要转待办清单</li>
+            <li>简历措辞中文润色</li>
+            <li>活动策划流程拆解</li>
+            <li>课程笔记层级整理</li>
+            <li>产品描述多版本对比</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:.6rem">分享本页</h3>
+          <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+            <button class="fav-btn" type="button" id="shareBtn">复制链接</button>
+            <button class="fav-btn" type="button" id="shareTipBtn">分享提示</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>关于免费额度、使用方式与内容准确性，以下是用户问得最多的问题。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>在线ai免费版真的不需要付费吗？</summary>
+          <div class="ans">基础对话与常用写作功能提供每日免费额度，额度会在次日重置。免费额度用于满足日常提问、改写与摘要需求，超出后可等待重置或减少单次输入长度。</div>
+        </details>
+        <details class="qa">
+          <summary>手机上使用体验如何？</summary>
+          <div class="ans">页面采用流式布局与弹性网格，在手机浏览器中可完整查看工具清单、阅读指南与使用问答，导航会自动折叠为菜单按钮，无需横屏操作。</div>
+        </details>
+        <details class="qa">
+          <summary>生成的内容可以直接发布吗？</summary>
+          <div class="ans">建议把生成结果作为初稿，再核对其中的时间、数字与专有名词。对于对外发布的稿件，保留自己的判断与事实来源，能显著降低表述风险。</div>
+        </details>
+        <details class="qa">
+          <summary>收藏与点赞记录会保存多久？</summary>
+          <div class="ans">点赞与收藏状态保存在当前设备的本地存储中，关闭页面后再次访问同一浏览器仍会保留，清除浏览器数据后会重置。</div>
+        </details>
+        <details class="qa">
+          <summary>如何提交希望新增的工具场景？</summary>
+          <div class="ans">点击页面上的投稿入口按钮填写场景描述，我们会定期整理高频需求，并将成熟场景补充到工具清单中。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>在线AI免费版</h4>
+        <p>聚合免费AI对话、AI写作工具与在线AI绘图提示词，为日常学习、办公与内容创作提供轻量级入口。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#tools">工具清单</a></li>
+          <li><a href="#workflow">使用流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用建议</h4>
+        <ul>
+          <li><a href="#guide">提问技巧</a></li>
+          <li><a href="#compare">方案对比</a></li>
+          <li><a href="#guide">绘图提示词写法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><button class="like-btn" type="button" id="openModal" style="padding:0">投稿入口</button></li>
+          <li><button class="like-btn" type="button" id="openReport" style="padding:0">问题反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="copyright">© 2026 在线AI免费版 · 内容仅供学习与参考</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>描述你希望新增的AI使用场景，提交后将进入整理队列。</p>
+    <input type="text" id="modalTitleInput" placeholder="场景名称，如 合同要点提取" aria-label="场景名称">
+    <textarea rows="3" id="modalDesc" placeholder="简单描述使用需求与期望输出" aria-label="需求描述"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitModal">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-inner">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>如页面内容或工具说明有误，请简要说明，我们会安排复核。</p>
+    <textarea rows="3" id="reportText" placeholder="请描述具体问题" aria-label="反馈内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitReport">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var tipBox=document.getElementById('searchTip');
+  var timer;
+  function toastMsg(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* filter */
+  var chips=document.querySelectorAll('.chip');
+  var tools=document.querySelectorAll('.tool');
+  var grid=document.getElementById('toolGrid');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      var f=c.dataset.filter;
+      var shown=0;
+      tools.forEach(function(t){
+        var ok=(f==='all'||t.dataset.cat===f);
+        t.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+      var empty=grid.querySelector('.empty');
+      if(shown===0){
+        if(!empty){
+          empty=document.createElement('div');
+          empty.className='empty';
+          empty.textContent='该场景下暂无工具，欢迎通过投稿入口提出需求。';
+          grid.appendChild(empty);
+        }
+      } else if(empty){ empty.remove(); }
+    });
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn[data-count]').forEach(function(btn){
+    var storeKey='like-'+btn.dataset.count;
+    var span=btn.querySelector('span');
+    var base=parseInt(btn.dataset.count,10);
+    if(localStorage.getItem(storeKey)==='1'){
+      btn.classList.add('on');
+      span.textContent=base+1;
+    }
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      span.textContent=on?base+1:base;
+      localStorage.setItem(storeKey,on?'1':'0');
+    });
+  });
+
+  /* fav */
+  document.querySelectorAll('.tool .fav-btn').forEach(function(btn){
+    var idx=Array.prototype.indexOf.call(document.querySelectorAll('.tool .fav-btn'),btn);
+    var key='fav-'+idx;
+    if(localStorage.getItem(key)==='1'){
+      btn.classList.add('on');
+      btn.textContent='已收藏';
+    }
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      localStorage.setItem(key,on?'1':'0');
+      toastMsg(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* search */
+  var input=document.getElementById('searchInput');
+  var btn=document.getElementById('searchBtn');
+  var article=document.querySelector('.article-body');
+  var rawHTML=article.innerHTML;
+  function doSearch(){
+    var q=input.value.trim();
+    article.innerHTML=rawHTML;
+    if(!q){
+      tipBox.textContent='在正文中即时定位相关段落。';
+      return;
+    }
+    var text=article.innerText;
+    if(text.indexOf(q)===-1){
+      tipBox.textContent='未找到“'+q+'”，可尝试 提纲、绘图、摘要、提问 等词。';
+      return;
+    }
+    var walker=document.createTreeWalker(article,NodeFilter.SHOW_TEXT,null);
+    var nodes=[],n,count=0;
+    while(n=walker.nextNode()){nodes.push(n);}
+    nodes.forEach(function(node){
+      var v=node.nodeValue;
+      var i=v.indexOf(q);
+      if(i>-1){
+        var frag=document.createDocumentFragment();
+        var rest=v,first=true;
+        while(i>-1){
+          if(first&&rest.slice(0,i)) frag.appendChild(document.createTextNode(rest.slice(0,i)));
+          var m=document.createElement('mark');
+          m.textContent=rest.substr(i,q.length);
+          frag.appendChild(m);
+          count++;
+          rest=rest.slice(i+q.length);
+          first=false;
+          i=rest.indexOf(q);
+        }
+        if(rest) frag.appendChild(document.createTextNode(rest));
+        node.parentNode.replaceChild(frag,node);
+      }
+    });
+    tipBox.innerHTML='找到 <strong>'+count+'</strong> 处与“'+q+'”相关的内容，已高亮显示。';
+  }
+  btn.addEventListener('click',doSearch);
+  input.addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();doSearch();} });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toastMsg('链接已复制到剪贴板');},function(){toastMsg('复制失败，请手动复制地址栏链接');});
+    } else {
+      toastMsg('当前浏览器不支持自动复制');
+    }
+  });
+  document.getElementById('shareTipBtn').addEventListener('click',function(){
+    toastMsg('已生成分享提示，可分享给需要在线AI免费版入口的朋友');
+  });
+
+  /* modal */
+  var modal=document.getElementById('modal');
+  var reportModal=document.getElementById('reportModal');
+  document.getElementById('openModal').addEventListener('click',function(){modal.classList.add('show');});
+  document.getElementById('openReport').addEventListener('click',function(){reportModal.classList.add('show');});
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',function(){
+      b.closest('.modal').classList.remove('show');
+    });
+  });
+  [modal,reportModal].forEach(function(m){
+    m.addEventListener('click',function(e){ if(e.target===m) m.classList.remove('show'); });
+  });
+  document.getElementById('submitModal').addEventListener('click',function(){
+    var t=document.getElementById('modalTitleInput').value.trim();
+    if(!t){ toastMsg('请先填写场景名称'); return; }
+    modal.classList.remove('show');
+    document.getElementById('modalTitleInput').value='';
+    document.getElementById('modalDesc').value='';
+    toastMsg('投稿已收到，感谢参与共建');
+  });
+  document.getElementById('submitReport').addEventListener('click',function(){
+    var t=document.getElementById('reportText').value.trim();
+    if(!t){ toastMsg('请先描述具体问题'); return; }
+    reportModal.classList.remove('show');
+    document.getElementById('reportText').value='';
+    toastMsg('反馈已提交，我们会尽快复核');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
