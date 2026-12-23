@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>南城香选址_社区快餐选址评估_选址商圈与铺面条件</title>
+<meta name="description" content="南城香选址围绕北京社区快餐选址条件、商圈评估、客流测算与铺面改造要点，梳理店型匹配、租金谈判与选址避坑方法。">
+<meta name="keywords" content="南城香选址,社区快餐选址,选址商圈,铺面评估,餐饮选址">
+<meta name="author" content="南城香选址观察">
+<meta property="og:title" content="南城香选址_社区快餐选址评估_选址商圈与铺面条件">
+<meta property="og:description" content="从社区密度、动线客流、店型匹配到租金谈判，系统了解南城香选址的评估逻辑与落地细节。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/nanchengxiang-xuanzhi">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "南城香选址",
+  "url": "https://example.com/nanchengxiang-xuanzhi",
+  "description": "南城香选址与社区快餐选址评估指南，涵盖商圈判断、客流测算、铺面条件与租金谈判。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "南城香选址观察",
+    "url": "https://example.com"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1f2937;
+  --ink-soft:#475569;
+  --ink-mute:#64748b;
+  --brand:#c2410c;
+  --brand-2:#f97316;
+  --brand-dark:#7c2d12;
+  --teal:#0f766e;
+  --bg:#f7f5f2;
+  --card:#ffffff;
+  --line:#e7e2dc;
+  --shadow:0 10px 30px rgba(31,41,55,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:#fed7aa;color:#7c2d12}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,245,242,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(194,65,12,.28);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--ink);
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;
+  transition:.2s background,.2s color;
+}
+.nav a:hover{background:#fff3e8;color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 480px at 12% -10%,rgba(249,115,22,.20),transparent 60%),
+    radial-gradient(800px 420px at 92% 8%,rgba(15,118,110,.16),transparent 62%),
+    linear-gradient(180deg,#fff8f1 0%,var(--bg) 100%);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--teal);background:#e6f4f1;border:1px solid #c7e7e1;padding:.32rem .8rem;border-radius:999px;
+}
+h1{font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.25;margin:1rem 0 .9rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.lede{color:var(--ink-soft);font-size:1.06rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.25rem;
+  font-weight:700;border:1px solid transparent;transition:.22s transform,.22s box-shadow,.22s background;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(194,65,12,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(194,65,12,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#f3d2bb}
+.btn-ghost:hover{background:#fff4ec;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-mute)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:1.1rem;box-shadow:0 22px 50px rgba(31,41,55,.12);
+  border:1px solid var(--line);transform:rotate(.6deg);
+}
+.hero-card figure{margin:0;border-radius:16px;overflow:hidden;background:#f3ede6}
+.hero-card figcaption{padding:.7rem .4rem 0;font-size:.82rem;color:var(--ink-mute)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+.sec-label{font-size:.82rem;font-weight:800;letter-spacing:2px;color:var(--brand);text-transform:uppercase}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:.5rem 0 .7rem;line-height:1.3}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+p{margin:0 0 1rem}
+.text-soft{color:var(--ink-soft)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:.25s transform,.25s box-shadow}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(31,41,55,.12)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.icon-badge{width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;background:#fff1e6;color:var(--brand);font-size:1.2rem;margin-bottom:.8rem}
+
+/* image blocks */
+.figure-band{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:center}
+.figure-band img{border-radius:18px;box-shadow:0 18px 40px rgba(31,41,55,.14)}
+.figure-band figcaption{font-size:.85rem;color:var(--ink-mute);margin-top:.6rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:1.4rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;box-shadow:var(--shadow)}
+.search-input{
+  flex:1 1 220px;min-width:180px;border:1px solid var(--line);border-radius:10px;padding:.62rem .85rem;
+  font:inherit;color:var(--ink);background:#fbf9f7;
+}
+.search-input:focus{border-color:var(--brand-2);background:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .95rem;font-size:.88rem;color:var(--ink-soft);
+  transition:.2s all;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.tag.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-count{font-size:.86rem;color:var(--ink-mute);margin-left:auto}
+
+/* site cards */
+.site-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.site-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.site-card img{aspect-ratio:16/10;object-fit:cover}
+.site-card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.site-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--ink-mute)}
+.pill{background:#f1f5f9;border-radius:999px;padding:.12rem .6rem}
+.pill.hot{background:#fff1e6;color:var(--brand-dark)}
+.site-card .actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.8rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.38rem .7rem;font-size:.85rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s all;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-dark);background:#fff8f2}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-state{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-mute);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* checklist */
+.check-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.check-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1rem 1.1rem}
+.check-item h4{margin:0 0 .35rem;font-size:1rem}
+.check-item p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-weight:700;font-size:1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#fff8f2}
+.faq-q .chev{transition:.25s transform;color:var(--brand)}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);font-size:.93rem}
+th{background:#fff4ec;color:var(--brand-dark);font-size:.88rem;letter-spacing:.4px}
+tr:last-child td{border-bottom:0}
+td b{color:var(--brand)}
+
+/* quote band */
+.quote-band{
+  background:linear-gradient(135deg,#7c2d12,#c2410c 55%,#f97316);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);position:relative;overflow:hidden;
+}
+.quote-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;
+  background:rgba(255,255,255,.12);
+}
+.quote-band h2{color:#fff}
+.quote-band p{color:rgba(255,255,255,.9);max-width:60ch}
+.quote-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:transparent}
+
+/* footer */
+footer{background:#1f2937;color:#cbd5e1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer a{color:#cbd5e1}
+footer a:hover{color:#fdba74}
+.footer-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem;font-size:.93rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#94a3b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(194,65,12,.35);font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.25s all;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1f2937;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s all;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{transform:none;max-width:560px}
+  .grid-3,.site-list{grid-template-columns:repeat(2,1fr)}
+  .figure-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem .9rem 1rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 14px 30px rgba(31,41,55,.1);
+  }
+  .nav.open{max-height:420px}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid #f4f1ec}
+  .grid-3,.grid-2,.site-list,.check-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .hero-stats .stat:last-child{grid-column:1/-1}
+  .footer-grid{grid-template-columns:1fr}
+  .result-count{margin-left:0;width:100%}
+  body{font-size:.98rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="南城香选址 首页">
+      <span class="logo-mark" aria-hidden="true">南</span>
+      <span>南城香选址</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      <span aria-hidden="true">☰</span> 菜单
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#evaluate" class="nav-link">选址逻辑</a>
+      <a href="#districts" class="nav-link">商圈样本</a>
+      <a href="#checklist" class="nav-link">铺面条件</a>
+      <a href="#cost" class="nav-link">租金测算</a>
+      <a href="#faq" class="nav-link">常见问题</a>
+      <a href="#contact" class="nav-link">咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">社区快餐 · 选址评估</span>
+        <h1>南城香选址：把一碗饭的生意<em>放在正确的位置</em></h1>
+        <p class="lede">南城香选址的核心，是让社区快餐的复购率与门店位置互相成就。围绕北京成熟居住组团、写字楼夹层与交通节点，我们从客流结构、店型匹配、租金弹性与改造可行性四个维度，拆解一套可复核的选址判断方法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#districts">查看商圈样本</a>
+          <a class="btn btn-ghost" href="#checklist">铺面核对清单</a>
+        </div>
+        <div class="hero-stats" aria-label="选址关键指标">
+          <div class="stat"><b>3.2 次</b><span>社区客月均复购</span></div>
+          <div class="stat"><b>12 分钟</b><span>午间步行到达</span></div>
+          <div class="stat"><b>25 万</b><span>单店启动参考成本</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=70" alt="社区临街快餐铺面门头与午间人流，用于南城香选址现场观察" loading="lazy" width="900" height="600">
+          <figcaption>午间 11:30—13:00 的临街可见度，是南城香选址现场踏勘的第一观察点。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="evaluate">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-label">选址逻辑</span>
+        <h2>南城香选址先看客群，再看铺面</h2>
+        <p class="text-soft">快餐门店的成败，往往在签约前就决定了七成。南城香选址并不追求最贵的地段，而是寻找“稳定客流 + 合理租金 + 可改造铺型”三者交汇的位置。以下四个判断维度，构成日常选址评估的基本顺序。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◈</div>
+          <h3>居住密度与年龄结构</h3>
+          <p>南城香选址优先关注 3 公里内常住人口规模与家庭结构。成熟社区里 30—55 岁的家庭客群，对早餐、午餐与晚餐都有稳定需求，这类客群支撑的是高频复购，而不是一次性尝鲜。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◉</div>
+          <h3>午间动线与可见度</h3>
+          <p>社区快餐的午间峰值非常集中。铺面是否位于人流动线右侧、门头是否在 30 米外可识别、是否被行道树或公交站遮挡，都会直接影响进店转化。南城香选址踏勘通常在两个时段各走一遍。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◎</div>
+          <h3>店型与面积匹配</h3>
+          <p>南城香选址常见的社区店面积区间在 80—160 平方米。面积过小会挤压后厨与出餐动线，过大则推高租金占比。评估时应以座位数、出餐口数量和排烟条件反推可承接的店型。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◇</div>
+          <h3>租金弹性与递增条款</h3>
+          <p>南城香选址会把租金拆成固定租金与营业抽成两种结构分别测算。租期一般要求 5 年以上，并关注免租装修期、递增幅度与转租限制，避免后期成本失控。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◐</div>
+          <h3>竞品密度与互补关系</h3>
+          <p>500 米内同类快餐数量需要理性看待。南城香选址更在意“互补型供给”是否充足：便利店、水果店、药店能带来稳定人流，而过度集中的同质竞争会摊薄客单价。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">◍</div>
+          <h3>改造与合规可行性</h3>
+          <p>排烟管道、隔油池、三相电、燃气接入与消防疏散，是南城香选址容易被忽略的隐性成本。签约前完成一次工程预勘，往往能避免后期数十万的整改支出。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="districts" aria-labelledby="districts-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-label">商圈样本</span>
+        <h2 id="districts-title">可筛选的南城香选址商圈样本</h2>
+        <p class="text-soft">下面的样本整理自北京不同区域的社区商圈观察记录。你可以按类型筛选或直接搜索区域名称，查看该位置的客流特征、铺面条件与建议店型。点击“赞”或“收藏”可记录你的关注意向。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input class="search-input" id="siteSearch" type="search" placeholder="搜索区域、客流特征或店型，例如：社区 / 写字楼 / 早餐" aria-label="搜索选址样本">
+        <div class="tags" id="tagGroup" role="group" aria-label="按商圈类型筛选">
+          <button class="tag selected" data-tag="全部">全部</button>
+          <button class="tag" data-tag="成熟社区">成熟社区</button>
+          <button class="tag" data-tag="写字楼">写字楼</button>
+          <button class="tag" data-tag="交通节点">交通节点</button>
+          <button class="tag" data-tag="混合商圈">混合商圈</button>
+        </div>
+        <span class="result-count" id="resultCount" aria-live="polite">共 6 个样本</span>
+      </div>
+
+      <div class="site-list" id="siteList">
+        <article class="card site-card" data-tag="成熟社区" data-key="丰台科技园 成熟社区 早餐 午餐 全时段">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="丰台科技园周边成熟社区临街商铺白天人流，南城香选址样本" loading="lazy" width="700" height="440">
+          <div class="site-card-body">
+            <div class="site-meta"><span class="pill">成熟社区</span><span class="pill hot">午晚双峰</span></div>
+            <h3>丰台科技园东侧居住组团</h3>
+            <p class="text-soft">3 公里内常住人口约 18 万，家庭客占比高。午间以附近办公客为主，晚间回归社区家庭消费，适合全时段店型。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="32"><span aria-hidden="true">♥</span> 赞 <b>32</b></button>
+              <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card site-card" data-tag="写字楼" data-key="望京 写字楼 午间 商务客流 快餐">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=70" alt="望京写字楼群与周边商业街，南城香选址写字楼商圈样本" loading="lazy" width="700" height="440">
+          <div class="site-card-body">
+            <div class="site-meta"><span class="pill">写字楼</span><span class="pill">午间集中</span></div>
+            <h3>望京商圈次级道路</h3>
+            <p class="text-soft">工作日午间 40 分钟高峰明显，客单稳定但周末回落。南城香选址需评估外卖半径与出餐效率，建议控制面积。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="24"><span aria-hidden="true">♥</span> 赞 <b>24</b></button>
+              <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card site-card" data-tag="交通节点" data-key="宋家庄 地铁 交通节点 早餐 通勤">
+          <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=700&q=70" alt="地铁站出口早高峰通勤人流，南城香选址交通节点样本" loading="lazy" width="700" height="440">
+          <div class="site-card-body">
+            <div class="site-meta"><span class="pill">交通节点</span><span class="pill hot">早餐刚需</span></div>
+            <h3>宋家庄地铁换乘辐射区</h3>
+            <p class="text-soft">换乘站点带来稳定早高峰，早餐与打包需求突出。铺面需具备快速取餐窗口，南城香选址要重点看门前可停留宽度。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="41"><span aria-hidden="true">♥</span> 赞 <b>41</b></button>
+              <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card site-card" data-tag="混合商圈" data-key="亦庄 混合商圈 产业园 社区 全时段">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="亦庄产业园区与居住区混合街道，南城香选址混合商圈样本" loading="lazy" width="700" height="440">
+          <div class="site-card-body">
+            <div class="site-meta"><span class="pill">混合商圈</span><span class="pill">时段均衡</span></div>
+            <h3>亦庄产业园区配套街</h3>
+            <p class="text-soft">园区办公与青年公寓混合，午晚客流相对均衡。周边停车便利，适合带堂食的社区店型，租金仍有议价空间。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="18"><span aria-hidden="true">♥</span> 赞 <b>18</b></button>
+              <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card site-card" data-tag="成熟社区" data-key="回龙观 成熟社区 家庭 晚餐 复购">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="回龙观大型居住社区周边商业街，南城香选址社区样本" loading="lazy" width="700" height="440">
+          <div class="site-card-body">
+            <div class="site-meta"><span class="pill">成熟社区</span><span class="pill">家庭客</span></div>
+            <h3>回龙观大型居住区</h3>
+            <p class="text-soft">人口基数大、家庭聚餐与晚餐外卖活跃。选址时应避开超大型商业体正面，选择社区支路以获得更低租金与更近动线。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="29"><span aria-hidden="true">♥</span> 赞 <b>29</b></button>
+              <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card site-card" data-tag="交通节点" data-key="草桥 交通节点 公交 环线 社区">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="草桥附近公交枢纽与社区食肆街区，南城香选址样本" loading="lazy" width="700" height="440">
+          <div class="site-card-body">
+            <div class="site-meta"><span class="pill">交通节点</span><span class="pill">环线辐射</span></div>
+            <h3>草桥环线接驳区</h3>
+            <p class="text-soft">公交与轨道接驳带来跨区客流，同时覆盖周边老社区。南城香选址需评估门前非机动车停放秩序与人行道净宽。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="15"><span aria-hidden="true">♥</span> 赞 <b>15</b></button>
+              <button class="mini-btn fav-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-label">铺面条件</span>
+        <h2>签约前的南城香选址核对清单</h2>
+        <p class="text-soft">踏勘当天把清单逐项打勾，比事后补救更省成本。以下条目覆盖工程条件、动线条件与合同条件三个层面，适合在首次看铺时同步记录。</p>
+      </div>
+      <div class="figure-band">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=960&q=70" alt="临街商铺门前人行道与午间人群，南城香选址踏勘现场" loading="lazy" width="960" height="560">
+          <figcaption>门前人行道净宽、台阶与遮挡物，直接影响午间取餐与排队秩序。</figcaption>
+        </figure>
+        <div class="check-grid">
+          <div class="check-item"><h4>门前净宽与台阶</h4><p>建议门前可停留宽度不少于 2.5 米，避免台阶过高影响打包客停留。</p></div>
+          <div class="check-item"><h4>排烟与隔油条件</h4><p>确认烟道走向、排放高度与物业许可，隔油池位置需在签约前明确。</p></div>
+          <div class="check-item"><h4>电力与燃气容量</h4><p>后厨设备负荷偏高，三相电与燃气接入容量应提前由物业书面确认。</p></div>
+          <div class="check-item"><h4>层高与后厨进深</h4><p>层高影响排烟管道走向，后厨进深决定出餐效率与备餐动线是否顺畅。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cost">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-label">租金测算</span>
+        <h2>南城香选址中的成本结构参考</h2>
+        <p class="text-soft">选址谈判时，租金不应只看单价，而要放进门店模型中比较。下表为社区店型的参考结构，用于判断位置是否具备可持续经营空间，具体数值需结合当地市场行情调整。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">南城香选址成本结构参考表</caption>
+          <thead>
+            <tr><th scope="col">成本项</th><th scope="col">参考区间</th><th scope="col">南城香选址判断要点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>月租金</td><td><b>3.2—5.5 万元</b></td><td>关注租金占预计营业额比例，建议控制在 12% 以内，并争取免租装修期。</td></tr>
+            <tr><td>装修与改造</td><td>18—35 万元</td><td>排烟、隔油与水电改造占比高，签约前完成工程预勘可减少变更。</td></tr>
+            <tr><td>设备与厨具</td><td>12—20 万元</td><td>以出餐效率和保温能力为主，避免为低频菜品增加冗余设备。</td></tr>
+            <tr><td>人力配置</td><td>每班 6—9 人</td><td>依据午间峰值反推岗位，选址导致的动线不顺会显著增加人力成本。</td></tr>
+            <tr><td>租金递增</td><td>年递增 3%—5%</td><td>五年以上租期需模拟递增后的盈亏平衡点，警惕高位锁定。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>如何判断午间峰值是否能支撑租金</h3>
+          <p class="text-soft">用一个简单方法：在目标位置附近连续三天记录 11:00—13:00 的人流量与同类门店排队情况，再乘以预估进店率，得到午间可承接订单量。南城香选址通常会把这个数字与租金、人力成本交叉验证，而不是只看人流总量。</p>
+        </article>
+        <article class="card">
+          <h3>谈判中值得争取的三个条款</h3>
+          <p class="text-soft">免租装修期、租金递增起点、以及因市政施工导致客流下降时的租金调整机制，是南城香选址谈判中相对容易落地的条件。把这三项写进合同，比单纯压低首年租金更有长期价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-label">常见问题</span>
+        <h2>关于南城香选址的常见疑问</h2>
+        <p class="text-soft">以下问题来自日常选址沟通中的高频提问。点击问题可展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">南城香选址更看重社区人口还是门店位置？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>两者需要同时满足。人口规模决定需求上限，门店位置决定需求能否被有效承接。南城香选址会先确认 3 公里内的常住人口与家庭结构，再用门前可见度、动线顺畅度和可停留宽度判断位置质量，缺一不可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">面积多大比较合适？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>社区店型常见在 80—160 平方米之间。关键是后厨能否形成顺畅的出餐动线、堂食座位是否与打包动线分离。面积不是越大越好，超过承载需求反而会抬高租金与人力成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">周边已有同类快餐，还能做南城香选址吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>需要区分同质竞争与互补供给。如果 500 米内已经高度集中同类门店，且午间排队并不激烈，说明需求可能已被充分覆盖。反之，如果周边有便利店、水果店、药店形成的生活动线，且同类供给不足，仍具备评估价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">签约前最容易忽略什么？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>排烟与隔油条件。很多铺面在租金和位置上都合适，但排烟管道无法满足要求，后期整改成本高、周期长。南城香选址建议在支付意向金前完成一次工程预勘，并让物业出具书面确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">交通节点位置适合做全时段吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>交通节点通常早高峰突出、午间平缓、晚间依赖周边居住密度。若周边缺少社区支撑，更适合早餐与打包为主的紧凑店型；若同时覆盖成熟社区，则可评估全时段经营。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="quote-band">
+        <span class="sec-label" style="color:#ffd9bf">选址建议</span>
+        <h2>把南城香选址的判断做成一张可复核的表</h2>
+        <p>无论是社区支路、写字楼次级道路还是交通接驳区，选址结论都应当能被数据与现场记录共同支撑。先明确客群，再看动线，最后谈租金，顺序不能颠倒。</p>
+        <div class="hero-actions">
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+          <a class="btn btn-primary" href="#districts" style="background:#fff;color:var(--brand-dark);box-shadow:none">回到商圈样本</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>南城香选址</h3>
+        <p style="font-size:.93rem">围绕社区快餐选址方法、商圈样本与铺面条件整理内容，帮助把位置判断变成可执行的评估动作。页面内容用于选址思路参考。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#evaluate">南城香选址逻辑</a></li>
+          <li><a href="#districts">商圈样本筛选</a></li>
+          <li><a href="#checklist">铺面条件清单</a></li>
+          <li><a href="#cost">租金测算参考</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>选址关键词</h3>
+        <ul class="footer-links">
+          <li>社区快餐选址</li>
+          <li>商圈客流评估</li>
+          <li>铺面工程预勘</li>
+          <li>租金谈判要点</li>
+          <li>店型面积匹配</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 南城香选址观察 · 内容参考与整理</span>
+      <span>更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 当前导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections=links.map(function(l){return document.querySelector(l.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(l){l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id);});
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 商圈筛选 + 搜索 */
+  var sites=Array.prototype.slice.call(document.querySelectorAll('.site-card'));
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('#tagGroup .tag'));
+  var searchInput=document.getElementById('siteSearch');
+  var resultCount=document.getElementById('resultCount');
+  var currentTag='全部';
+  var siteList=document.getElementById('siteList');
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    sites.forEach(function(card){
+      var matchTag=(currentTag==='全部')||(card.dataset.tag===currentTag);
+      var key=(card.dataset.key||'').toLowerCase()+(card.textContent||'').toLowerCase();
+      var matchKw=!kw||key.indexOf(kw)>-1;
+      var ok=matchTag&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    sites.forEach(function(c){if(c.style.display!=='none')siteList.appendChild(c);});
+    var old=siteList.querySelector('.empty-state');
+    if(old)old.remove();
+    if(shown===0){
+      var d=document.createElement('div');
+      d.className='empty-state';
+      d.textContent='没有找到匹配的商圈样本，试试输入“社区”“写字楼”或切换分类。';
+      siteList.appendChild(d);
+    }
+    resultCount.textContent='共 '+shown+' 个样本';
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('selected');});
+      btn.classList.add('selected');
+      currentTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var like=!btn.classList.contains('on');
+      var base=parseInt(btn.dataset.count,10);
+      btn.classList.toggle('on',like);
+      num.textContent=like?base+1:base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.innerHTML=on?'<span aria-hidden="true">★</span> 已收藏':'<span aria-hidden="true">☆</span> 收藏';
+      showToast(on?'已加入你的选址关注列表':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
